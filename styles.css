@@ -1,0 +1,56 @@
+header {
+    text-align: center;
+    background-color: rgb(70, 67, 67);
+    color: white;
+    margin: 0;
+    padding: 15px 0;
+    width: 100vw;
+    box-sizing: border-box;
+    font-family: 'Georgia';
+}
+
+main {
+    display: flex;
+    
+   
+}
+nav {
+    height:550px; 
+}
+
+nav a {
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(92, 92, 92);
+    text-decoration: none;
+    color: white;
+    margin: 0;
+    padding: 20px 30px;
+    width: 15vw;
+    height: 64px;
+    box-sizing: border-box;
+    font-family: 'Georgia';
+};
+
+
+section, iframe {
+    flex: 1;;
+   
+    
+    text-align: left;
+   
+}
+
+footer {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100vw;
+    background-color: rgb(70, 67, 67);
+    color: white;
+    font-family: 'Georgia';
+    text-align: center;
+    height: 50px;
+    padding: 7px 0;
+    z-index: 100;
+};
